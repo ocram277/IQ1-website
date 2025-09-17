@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQ1 Recruitment | SAP & Microsoft Specialist IT Talent</title>
+    
+    <style>
+        /* General Reset & Typography */
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; color: #333; background-color: #f8f8f8; line-height: 1.6; }
+        h1, h2, h3 { color: #1a237e; font-weight: 700; margin-top: 0; }
+        
+        /* Layout & Navigation */
+        .header { background-color: #1a237e; color: white; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: bold; color: #00bcd4; } /* Teal Accent for Logo */
+        .nav a { color: white; text-decoration: none; margin-left: 25px; transition: color 0.3s; }
+        .nav a:hover { color: #00bcd4; }
+        
+        /* Hero Section */
+        .hero { 
+            background-color: #333; 
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1500x500/000000/ffffff?text=Modern+Tech+Background'); 
+            background-size: cover;
+            text-align: center; 
+            padding: 120px 20px; 
+            color: white; 
+        }
+        .hero h1 { font-size: 52px; margin-bottom: 15px; color: white; }
+        .hero p { font-size: 20px; margin-bottom: 50px; }
+        
+        /* CTAs */
+        .cta-button { 
+            padding: 15px 35px; 
+            margin: 0 12px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            display: inline-block; 
+            text-transform: uppercase;
+            transition: opacity 0.3s;
+        }
+        .cta-primary { background-color: #00bcd4; color: white; border: 2px solid #00bcd4; } /* Teal Primary */
+        .cta-secondary { background-color: transparent; color: white; border: 2px solid white; }
+        .cta-button:hover { opacity: 0.9; }
+
+        /* Sections */
+        .section { padding: 80px 50px; text-align: center; }
+        .section-light { background-color: white; }
+        .section-dark { background-color: #f0f0f0; }
+        .section h2 { margin-bottom: 40px; font-size: 32px; }
+
+        /* Features/Niche Boxes */
+        .features { display: flex; justify-content: space-between; gap: 30px; margin-top: 40px; max-width: 1100px; margin-left: auto; margin-right: auto; }
+        .feature-box { width: 33.33%; padding: 30px; border-radius: 8px; text-align: left; background-color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .feature-box h3 { color: #1a237e; margin-bottom: 10px; border-bottom: 2px solid #00bcd4; display: inline-block; padding-bottom: 5px; }
+
+        /* Footer */
+        .footer { background-color: #1a237e; color: #ccc; text-align: center; padding: 30px 0; font-size: 14px; }
+        .footer a { color: #00bcd4; text-decoration: none; margin: 0 10px; }
+        
+        /* Mobile adjustments (basic responsive design) */
+        @media (max-width: 768px) {
+            .header, .nav { flex-direction: column; }
+            .nav a { margin: 5px 0; }
+            .hero h1 { font-size: 36px; }
+            .features { flex-direction: column; }
+            .feature-box { width: auto; margin-bottom: 20px; }
+            .cta-button { display: block; margin: 10px auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">IQ1</div>
+        <div class="nav">
+            <a href="clients.html">For Employers</a>
+            <a href="candidates.html">For Candidates</a>
+            <a href="jobs.html">View Jobs</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>SAP & Microsoft Talent. Precisely Placed.</h1>
+        <p>Specialist recruitment connecting the best IT professionals with leading enterprises across the **SAP** and **Microsoft** ecosystems.</p>
+        <a href="clients.html" class="cta-button cta-primary">HIRE YOUR NEXT SPECIALIST</a>
+        <a href="candidates.html" class="cta-button cta-secondary">FIND A JOB NOW</a>
+    </div>
+
+    <div class="section section-dark">
+        <h2>Your Ecosystem is Our Expertise.</h2>
+        <p>We don't just fill IT roles—we immerse ourselves in the technology that powers your business. IQ1 provides a rapid pipeline of professionals skilled in the specific, in-demand areas.</p>
+        <div class="features">
+            <div class="feature-box">
+                <h3>SAP & ERP</h3>
+                <p>Functional, Technical, BASIS, and leadership roles across S/4HANA, ECC, and critical cloud migrations.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Microsoft Stack</h3>
+                <p>Azure DevOps Engineers, .NET Developers, Power Platform Specialists, and Dynamics 365 experts.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Digital Leadership</h3>
+                <p>CTOs, IT Directors, and Program Managers with proven track records in complex enterprise environments.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section section-light">
+        <h2>The IQ1 Advantage: Speed, Quality, and Focus.</h2>
+        <div class="features">
+            <div class="feature-box" style="text-align: center;">
+                <h3><span style="color: #00bcd4;">01.</span> Faster Placements</h3>
+                <p>Our curated talent pool reduces time-to-hire compared to generalist agencies. Get the right fit, quicker.</p>
+            </div>
+            <div class="feature-box" style="text-align: center;">
+                <h3><span style="color: #00bcd4;">02.</span> Unmatched Quality</h3>
+                <p>Every candidate is technically vetted by in-house experts. Skills are confirmed before they reach your desk.</p>
+            </div>
+            <div class="feature-box" style="text-align: center;">
+                <h3><span style="color: #00bcd4;">03.</span> Genuine Partnership</h3>
+                <p>Flexible permanent, contract, and executive search solutions built around your unique business goals.</p>
+            </div>
+        </div>
+        <a href="clients.html" class="cta-button cta-primary" style="margin-top: 40px;">LEARN MORE ABOUT OUR PROCESS</a>
+    </div>
+
+    <div class="hero" style="background-color: #1a237e; padding: 60px 20px;">
+        <h2>Ready for Your Next Career Move?</h2>
+        <p>Access exclusive SAP and Microsoft opportunities you won't find on public job boards.</p>
+        <a href="jobs.html" class="cta-button cta-primary">VIEW OPEN ROLES</a>
+    </div>
+
+    <div class="footer">
+        &copy; 2025 IQ1 Recruitment. All Rights Reserved. 
+        <a href="privacy
